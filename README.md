@@ -97,8 +97,8 @@ open http://localhost:8000/ui
 
 - [x] Phase 1 — Core analysis engine (LangChain chain, structured output, PDF extraction)
 - [x] Phase 2 — FastAPI server + Gradio local UI
-- [ ] Phase 3 — Twilio webhook (receive WhatsApp messages/PDFs, reply via REST API)
-- [ ] Phase 4 — RAG follow-up Q&A over the analyzed contract
+- [x] Phase 3 — Twilio webhook (receive WhatsApp messages/PDFs, reply via REST API)
+- [x] Phase 4 — RAG follow-up Q&A over the analyzed contract
 
 ## Testing the analysis pipeline locally
 

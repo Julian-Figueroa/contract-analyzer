@@ -15,7 +15,9 @@ class Settings:
     twilio_account_sid: str
     twilio_auth_token: str
     twilio_whatsapp_from: str
+    twilio_messaging_service_sid: str
     app_base_url: str
+    skip_twilio_validation: bool = False
 
 
 def _require(key: str) -> str:
@@ -34,5 +36,7 @@ settings = Settings(
     twilio_account_sid=os.getenv("TWILIO_ACCOUNT_SID", ""),
     twilio_auth_token=os.getenv("TWILIO_AUTH_TOKEN", ""),
     twilio_whatsapp_from=os.getenv("TWILIO_WHATSAPP_FROM", ""),
+    twilio_messaging_service_sid=os.getenv("TWILIO_MESSAGING_SERVICE_SID", ""),
     app_base_url=os.getenv("APP_BASE_URL", "http://localhost:8000"),
+    skip_twilio_validation=os.getenv("SKIP_TWILIO_VALIDATION", "false").lower() == "true",
 )
